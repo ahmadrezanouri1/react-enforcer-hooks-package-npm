@@ -1,0 +1,35 @@
+{
+  "name": "react-enforcer-hooks",
+  "version": "0.0.5",
+  "description": "Custom React Hooks to enforce best practices and clean state management.",
+  "main": "dist/index.js",
+  "module": "dist/index.esm.js",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "rollup -c",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "react",
+    "hooks",
+    "utility",
+    "frontend",
+    "nextjs",
+    "state-management",
+    "react-enforcer-hooks"
+  ],
+  "author": "Ahmmadreza",
+  "license": "ISC",
+  "peerDependencies": {
+    "react": ">=16.8.0"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.28.5",
+    "@babel/preset-env": "^7.28.5",
+    "@babel/preset-react": "^7.28.5",
+    "@rollup/plugin-babel": "^6.1.0",
+    "rollup": "^4.53.3"
+  }
+}
